@@ -1,0 +1,811 @@
+{
+    "save_version": 1,
+    "farm": {
+        "cols": 10,
+        "rows": 9,
+        "tiles": [
+            [
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                }
+            ],
+            [
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                }
+            ],
+            [
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                }
+            ],
+            [
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": "rock",
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": "rock",
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                }
+            ],
+            [
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                }
+            ],
+            [
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                }
+            ],
+            [
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": "rock",
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                }
+            ],
+            [
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": "rock",
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 3,
+                    "growth_timer": 2.050999999999998,
+                    "crop_type": "wheat",
+                    "investment_cost": 5,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 3,
+                    "growth_timer": 2.4329999999999976,
+                    "crop_type": "wheat",
+                    "investment_cost": 5,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                }
+            ],
+            [
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 0,
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 3,
+                    "growth_timer": 4.945000000000041,
+                    "crop_type": "carrot",
+                    "investment_cost": 10,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 3,
+                    "growth_timer": 5.380000000000045,
+                    "crop_type": "carrot",
+                    "investment_cost": 10,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": 3,
+                    "growth_timer": 5.79400000000005,
+                    "crop_type": "carrot",
+                    "investment_cost": 10,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                },
+                {
+                    "state": "market",
+                    "growth_timer": 0.0,
+                    "crop_type": null,
+                    "investment_cost": 0,
+                    "harvest_timer": 0.0,
+                    "has_repellent": false
+                }
+            ]
+        ]
+    },
+    "player": {
+        "col": 9,
+        "row": 8,
+        "cash": 30,
+        "inventory": {
+            "wheat_seed": 0,
+            "carrot_seed": 0,
+            "corn_seed": 0,
+            "pumpkin_seed": 0,
+            "wheat": 0,
+            "carrot": 0,
+            "corn": 0,
+            "pumpkin": 0,
+            "manure": 0,
+            "repellent": 1
+        },
+        "item_cost_basis": {
+            "wheat_seed": [],
+            "carrot_seed": [],
+            "corn_seed": [],
+            "pumpkin_seed": [],
+            "wheat": [],
+            "carrot": [],
+            "corn": [],
+            "pumpkin": [],
+            "manure": [],
+            "repellent": [
+                5
+            ]
+        },
+        "selected_seed": "wheat_seed",
+        "money_spent_since_upkeep": 170,
+        "profit_since_upkeep": 105,
+        "direction": "down"
+    },
+    "statistics": {
+        "harvested": {
+            "wheat": 10,
+            "carrot": 5,
+            "corn": 0,
+            "pumpkin": 0
+        },
+        "sold": {
+            "wheat": 10,
+            "carrot": 5,
+            "corn": 0,
+            "pumpkin": 0
+        },
+        "money_earned": 200,
+        "money_spent": 170,
+        "manure_used": 3,
+        "time_played": 167.55999999998573
+    },
+    "clock": {
+        "upkeep_cost": 25,
+        "upkeep_interval_seconds": 240.0,
+        "seconds_until_upkeep": 72.44000000004195,
+        "game_seconds_per_real_second": 524,
+        "total_game_seconds": 87801.44000000117,
+        "hour_index": 24,
+        "upkeep_increase_rate": 0.1,
+        "upkeep_profit_rate": 0.25,
+        "event_chance_per_hour": 0.05
+    }
+}
